@@ -1,0 +1,11 @@
+<<<<<<< HEAD
+<<<<<<< HEAD
+node_modules
+.env
+=======
+node_modules
+>>>>>>> e598bb4 (first commit)
+=======
+node_modules
+.env
+>>>>>>> 6b213fe (new change)
